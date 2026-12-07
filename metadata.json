@@ -1,0 +1,6 @@
+{
+  "name": "Nini — Won's Voice Assistant",
+  "description": "Minimalistic multilingual voice assistant fluent in English, Spanish, Portuguese, and Korean.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
